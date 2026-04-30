@@ -1,0 +1,45 @@
+body {
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    height: 400px;
+}
+
+.b-container{
+    width: 220px;
+    height: 270px;
+    background-color: rgb(147, 171, 163);
+    align-content: center;
+    border-radius: 20px;
+}
+
+.container{
+    background-color: rgb(197, 44, 44);
+    margin: auto;
+    width: 170px;
+    height: 250px;
+}
+
+.row{
+    display: flex;
+    gap: 5px;
+    margin-top: 15px;
+    margin-left: 15px;
+}
+.btn{
+    padding: 10px;
+    border-color: rgb(148, 240, 10);
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background-color: rgb(97, 136, 97);
+}
+
+@media screen and (min-width: 200px) and (max-width: 400px) { 
+    .Container{
+        width: 100%;
+        flex-direction: column;
+    }
+}
+
